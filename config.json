@@ -1,0 +1,21 @@
+{
+  "brand_name_cn": "AI 与独立开发搞钱早报",
+  "brand_name_en": "AI & Indie Goldmine Daily",
+  "tagline_cn": "每天 3 分钟过滤全球硅谷 / GitHub / Indie Hackers 高价值工具与变现信号",
+  "tagline_en": "Daily 3-minute radar of profitable indie micro-tools, trending repos & buildable AI signals",
+  "sponsor_cn": {
+    "badge": "免费在线效率神器推荐",
+    "title": "SnapMD 网页一键净剪 Markdown & 2027 AI 超级个体效率军火库",
+    "desc": "免费在线把杂乱网页清洗为 Markdown 与高清知识卡片（shichimiyaharuhi.github.io/snapmd-studio），更有 50+ 生产级 AI 规则包永久买断。",
+    "cta_text": "免费体验 SnapMD 在线工具 ↗",
+    "url": "https://shichimiyaharuhi.github.io/snapmd-studio/"
+  },
+  "sponsor_en": {
+    "badge": "Featured Builder Stack",
+    "title": "The 2027 AI Solo-Builder Vault + SnapMD Studio Pro",
+    "desc": "50+ battle-tested AGENTS.md rulebooks, security audit prompts, and 1-click clean webpage-to-Markdown Chrome extension.",
+    "cta_text": "Grab Lifetime Access ($19–$29) ↗",
+    "url": "https://haruhi6.gumroad.com/l/ai-solo-builder-vault-2027"
+  },
+  "max_items": 5
+}
