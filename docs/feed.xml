@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>AI 与独立开发搞钱早报</title>
+    <link>https://github.com/</link>
+    <description>每天 3 分钟过滤全球硅谷 / GitHub / Indie Hackers 高价值工具与变现信号</description>
+    
+        <item>
+          <title>fursonek/smooth — A bar, home panel, Start and window switcher for Windows 11, written in </title>
+          <link>https://github.com/fursonek/smooth</link>
+          <description>近一周在 GitHub 快速蹿升的新锐开源项目（已获 14402 星）：A bar, home panel, Start and window switcher for Windows 11, written in Rust | 搞钱切入点：趁国内还没人搬运介绍，第一时间录制 45 秒实测演示发小红书/视频号，或基于它封装免配置懒人模板包。</description>
+          <pubDate>Fri, 01 Jan 2027 07:14:40 GMT</pubDate>
+        </item>
+        
+        <item>
+          <title>anomalyco/bloodshot — A code-first film studio written in Blood</title>
+          <link>https://github.com/anomalyco/bloodshot</link>
+          <description>近一周在 GitHub 快速蹿升的新锐开源项目（已获 8594 星）：A code-first film studio written in Blood | 搞钱切入点：趁国内还没人搬运介绍，第一时间录制 45 秒实测演示发小红书/视频号，或基于它封装免配置懒人模板包。</description>
+          <pubDate>Fri, 01 Jan 2027 07:14:40 GMT</pubDate>
+        </item>
+        
+        <item>
+          <title>yetone/alma — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, </title>
+          <link>https://github.com/yetone/alma</link>
+          <description>近一周在 GitHub 快速蹿升的新锐开源项目（已获 8513 星）：AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android | 搞钱切入点：趁国内还没人搬运介绍，第一时间录制 45 秒实测演示发小红书/视频号，或基于它封装免配置懒人模板包。</description>
+          <pubDate>Fri, 01 Jan 2027 07:14:40 GMT</pubDate>
+        </item>
+        
+        <item>
+          <title>[Show HN] Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP</title>
+          <link>https://github.com/sunmodza/picgrep</link>
+          <description>硅谷独立开发者在 Hacker News 刚发布并获 209 高赞的实战新产品：Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP。 | 搞钱切入点：观察评论区用户的真实付费反馈与吐槽缺口，快速验证该细分工具是否值得做中文轻量化版本。</description>
+          <pubDate>Fri, 01 Jan 2027 07:14:40 GMT</pubDate>
+        </item>
+        
+        <item>
+          <title>[Show HN] Raxis – I rebuilt PyTorch&#x27;s core to understand how it works</title>
+          <link>https://github.com/pgmesa/raxis</link>
+          <description>硅谷独立开发者在 Hacker News 刚发布并获 51 高赞的实战新产品：Raxis – I rebuilt PyTorch&#x27;s core to understand how it works。 | 搞钱切入点：观察评论区用户的真实付费反馈与吐槽缺口，快速验证该细分工具是否值得做中文轻量化版本。</description>
+          <pubDate>Fri, 01 Jan 2027 07:14:40 GMT</pubDate>
+        </item>
+        
+  </channel>
+</rss>

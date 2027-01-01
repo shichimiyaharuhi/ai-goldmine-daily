@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+      <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#0b1120"/>
+          <stop offset="100%" stop-color="#060911"/>
+        </linearGradient>
+      </defs>
+      <rect width="900" height="1200" fill="url(#bg)"/>
+      <rect x="72" y="84" width="250" height="44" rx="22" fill="#064e3b"/>
+      <text x="100" y="114" fill="#34d399" font-size="22" font-weight="bold" font-family="PingFang SC, sans-serif">⚡ 2027-01-01 情报精选</text>
+      <text x="72" y="204" fill="#ffffff" font-size="56" font-weight="900" font-family="PingFang SC, sans-serif">全球 AI &amp; 独立开发</text>
+      <text x="72" y="276" fill="#eab308" font-size="54" font-weight="900" font-family="PingFang SC, sans-serif">今日 5 大搞钱信号拆解</text>
+      
+        <rect x="72" y="340" width="756" height="142" rx="20" fill="#131c2e" stroke="#263554" stroke-width="2"/>
+        <text x="104" y="396" fill="#10b981" font-size="26" font-weight="bold" font-family="PingFang SC, sans-serif">01 · GitHub (Rust) (14402 ★)</text>
+        <text x="104" y="444" fill="#f1f5f9" font-size="28" font-weight="600" font-family="PingFang SC, sans-serif">fursonek/smooth — A bar, hom...</text>
+        
+        <rect x="72" y="508" width="756" height="142" rx="20" fill="#131c2e" stroke="#263554" stroke-width="2"/>
+        <text x="104" y="564" fill="#10b981" font-size="26" font-weight="bold" font-family="PingFang SC, sans-serif">02 · GitHub (C) (8594 ★)</text>
+        <text x="104" y="612" fill="#f1f5f9" font-size="28" font-weight="600" font-family="PingFang SC, sans-serif">anomalyco/bloodshot — A code...</text>
+        
+        <rect x="72" y="676" width="756" height="142" rx="20" fill="#131c2e" stroke="#263554" stroke-width="2"/>
+        <text x="104" y="732" fill="#10b981" font-size="26" font-weight="bold" font-family="PingFang SC, sans-serif">03 · GitHub (Go) (8513 ★)</text>
+        <text x="104" y="780" fill="#f1f5f9" font-size="28" font-weight="600" font-family="PingFang SC, sans-serif">yetone/alma — AI agent harne...</text>
+        
+        <rect x="72" y="844" width="756" height="142" rx="20" fill="#131c2e" stroke="#263554" stroke-width="2"/>
+        <text x="104" y="900" fill="#10b981" font-size="26" font-weight="bold" font-family="PingFang SC, sans-serif">04 · Hacker News (209 pts)</text>
+        <text x="104" y="948" fill="#f1f5f9" font-size="28" font-weight="600" font-family="PingFang SC, sans-serif">[Show HN] Picgrep – ripgrep ...</text>
+        
+      <text x="72" y="1120" fill="#94a3b8" font-size="24" font-family="PingFang SC, sans-serif">每日 3 分钟跨语种高价值过滤 · 收藏防走丢</text>
+    </svg>
