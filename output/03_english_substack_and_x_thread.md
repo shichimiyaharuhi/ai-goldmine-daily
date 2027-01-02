@@ -1,26 +1,26 @@
-# AI & Indie Goldmine Daily — 2027-01-01
+# AI & Indie Goldmine Daily — 2027-01-02
 *Daily 3-minute radar of profitable indie micro-tools, trending repos & buildable AI signals*
 
 ---
 
-### 1. [fursonek/smooth — A bar, home panel, Start and window switcher for Windows 11, written in Rust](https://github.com/fursonek/smooth) `[GitHub (Rust) · 14402 ★]`
-- **What it does**: Breakout open-source Rust repository gaining 14402 stars in days: A bar, home panel, Start and window switcher for Windows 11, written in Rust
+### 1. [context-dot-dev/blood-browser — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwr](https://github.com/context-dot-dev/blood-browser) `[GitHub (JavaScript) · 6439 ★]`
+- **What it does**: Breakout open-source JavaScript repository gaining 6439 stars in days: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 - **Monetization Angle: Package a zero-config starter template, hosted wrapper, or niche workflow guide around this fast-growing repo.**
 
-### 2. [anomalyco/bloodshot — A code-first film studio written in Blood](https://github.com/anomalyco/bloodshot) `[GitHub (C) · 8594 ★]`
-- **What it does**: Breakout open-source C repository gaining 8594 stars in days: A code-first film studio written in Blood
+### 2. [zhinea/tinydroid — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, with](https://github.com/zhinea/tinydroid) `[GitHub (Rust) · 5613 ★]`
+- **What it does**: Breakout open-source Rust repository gaining 5613 stars in days: An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
 - **Monetization Angle: Package a zero-config starter template, hosted wrapper, or niche workflow guide around this fast-growing repo.**
 
-### 3. [yetone/alma — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and An](https://github.com/yetone/alma) `[GitHub (Go) · 8513 ★]`
-- **What it does**: Breakout open-source Go repository gaining 8513 stars in days: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+### 3. [DeadInternetStudios/wet-pixels — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for an](https://github.com/DeadInternetStudios/wet-pixels) `[GitHub (Python) · 5471 ★]`
+- **What it does**: Breakout open-source Python repository gaining 5471 stars in days: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
 - **Monetization Angle: Package a zero-config starter template, hosted wrapper, or niche workflow guide around this fast-growing repo.**
 
-### 4. [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep) `[Hacker News · 209 pts]`
-- **What it does**: Fresh Show HN indie launch gaining 209 points and active builder discussion: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP.
+### 4. [Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer](https://ooopsie.dev/) `[Hacker News · 205 pts]`
+- **What it does**: Fresh Show HN indie launch gaining 205 points and active builder discussion: OoOpsie – Out-of-order pipeline simulator and interactive explorer.
 - **Monetization Angle: Study top HN comment feature requests to spot underserved micro-SaaS or Chrome extension wedges.**
 
-### 5. [Show HN: Raxis – I rebuilt PyTorch's core to understand how it works](https://github.com/pgmesa/raxis) `[Hacker News · 51 pts]`
-- **What it does**: Fresh Show HN indie launch gaining 51 points and active builder discussion: Raxis – I rebuilt PyTorch's core to understand how it works.
+### 5. [Show HN: Big Wide – A social network built on RSS](https://bigwide.net/) `[Hacker News · 129 pts]`
+- **What it does**: Fresh Show HN indie launch gaining 129 points and active builder discussion: Big Wide – A social network built on RSS.
 - **Monetization Angle: Study top HN comment feature requests to spot underserved micro-SaaS or Chrome extension wedges.**
 
 ---
@@ -30,27 +30,27 @@
 ---
 ## Ready-to-Post X (Twitter) Thread
 
-**Tweet 1/6**: 5 breakout open-source repos & indie tool signals worth building around today (2027-01-01) 🧵👇
+**Tweet 1/6**: 5 breakout open-source repos & indie tool signals worth building around today (2027-01-02) 🧵👇
 
-**Tweet 2/6**: fursonek/smooth — A bar, home panel, Start and window switcher for Windows 11, written in Rust
-
-Monetization Angle: Package a zero-config starter template, hosted wrapper, or niche workflow guide around this fast-growing repo.
-https://github.com/fursonek/smooth
-
-**Tweet 3/6**: anomalyco/bloodshot — A code-first film studio written in Blood
+**Tweet 2/6**: context-dot-dev/blood-browser — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwr
 
 Monetization Angle: Package a zero-config starter template, hosted wrapper, or niche workflow guide around this fast-growing repo.
-https://github.com/anomalyco/bloodshot
+https://github.com/context-dot-dev/blood-browser
 
-**Tweet 4/6**: yetone/alma — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and An
+**Tweet 3/6**: zhinea/tinydroid — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, with
 
 Monetization Angle: Package a zero-config starter template, hosted wrapper, or niche workflow guide around this fast-growing repo.
-https://github.com/yetone/alma
+https://github.com/zhinea/tinydroid
 
-**Tweet 5/6**: Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP
+**Tweet 4/6**: DeadInternetStudios/wet-pixels — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for an
+
+Monetization Angle: Package a zero-config starter template, hosted wrapper, or niche workflow guide around this fast-growing repo.
+https://github.com/DeadInternetStudios/wet-pixels
+
+**Tweet 5/6**: Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer
 
 Monetization Angle: Study top HN comment feature requests to spot underserved micro-SaaS or Chrome extension wedges.
-https://github.com/sunmodza/picgrep
+https://ooopsie.dev/
 
 **Tweet 6/6**: Want our full vault of 50+ production AGENTS.md coding rules & 1-click clean Markdown extractor?
 
